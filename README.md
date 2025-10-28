@@ -37,7 +37,7 @@ This app solves Alex’s need for:
 | Styling          | Pure CSS                 |
 | State Management | React useState           |
 | API              | Open Library Search API  |
-| Deployment       | CodeSandbox / StackBlitz |
+| Deployment       | Vercel                   |
 
 ---
 
