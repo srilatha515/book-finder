@@ -73,7 +73,7 @@ index.css
 
 
 
-![App Screenshot](YOUR_SCREENSHOT_LINK_HERE)
+[![App Screenshot](YOUR_SCREENSHOT_LINK_HERE)](https://1drv.ms/i/c/c141960ff237806d/EXccfyyBjqhCkIiXZkdDh4IBzbYZHGBWhWZuPYKyAz3VuQ?e=z48xe6)
 
 ---
 
@@ -84,6 +84,8 @@ git clone https://github.com/YOUR_NAME/book-finder.git
 cd book-finder
 npm install
 npm start
+
+---
 
 ## Open Browser At:
 
