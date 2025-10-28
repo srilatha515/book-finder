@@ -3,7 +3,7 @@
 A simple and responsive web application that allows users to search for books using the Open Library API.
 
 ## 🚀 Demo
-🔗 Live App: [https://YOUR_DEPLOYED_LINK_HERE]
+🔗 Live App: [[https://YOUR_DEPLOYED_LINK_HERE]](https://book-finder-orpin-seven.vercel.app/)
 
 ---
 
@@ -53,6 +53,10 @@ Example endpoint:https://openlibrary.org/search.json?title=harry%20potter
 ## 🧩 Project Structure
 
 src/
+App.js
+App.css
+index.js
+index.css
 components/
 SearchBar.js
 SearchBar.css
@@ -60,12 +64,6 @@ BookList.js
 BookList.css
 BookItem.js
 BookItem.css
-App.js
-App.css
-index.js
-index.css
-
-
 
 ---
 
