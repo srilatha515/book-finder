@@ -3,7 +3,7 @@
 A simple and responsive web application that allows users to search for books using the Open Library API.
 
 ## 🚀 Demo
-🔗 Live App: [[https://YOUR_DEPLOYED_LINK_HERE]](https://book-finder-orpin-seven.vercel.app/)
+🔗 Live App: [(https://book-finder-orpin-seven.vercel.app/)]
 
 ---
 
@@ -87,5 +87,5 @@ npm start
 
 ## Open Browser At:
 
-http://localhost:3000
+[http://localhost:3000]
 
